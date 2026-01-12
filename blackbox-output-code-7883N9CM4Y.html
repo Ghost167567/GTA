@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTA V ONLINE — TRYHARD PVP DASHBOARD</title>
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+    <div class="sidebar" id="sidebar">
+        <div class="menu-toggle" onclick="toggleSidebar()">|||</div>
+        <ul class="menu">
+            <li><a href="#" onclick="showPanel('home')">HOME</a></li>
+            <li><a href="#" onclick="showPanel('online')">ONLINE HUB</a></li>
+            <li><a href="#" onclick="showPanel('friends')">FRIENDS</a></li>
+            <li><a href="#" onclick="showPanel('chat')">CHAT</a></li>
+            <li><a href="#" onclick="showPanel('pvp')">REQUEST PVP</a></li>
+            <li><a href="#" onclick="showPanel('rules')">PVP RULESET</a></li>
+            <li><a href="https://discord.gg/nTFQYtmZAt" target="_blank">JOIN DISCORD</a></li>
+        </ul>
+        <div class="profile-card">
+            <img id="profile-avatar" src="assets/img/avatars/default.png" alt="Avatar">
+            <div id="profile-info">
+                <p id="profile-username">USERNAME</p>
+                <p id="profile-platform">PLATFORM</p>
+            </div>
+        </div>
+    </div>
+    <div class="main-content">
+        <div id="home-panel" class="panel active">
+            <h2>WHAT IS TRYHARD PVP</h2>
+            <p>A hardcore competitive community for GTA Online PvP. Skill-based matches only.</p>
+            <h2>HOW PVP REQUESTS WORK</h2>
+            <p>Send requests to friends. Accept/decline. Use Discord for lobbies.</p>
+            <h2>WHY THIS SERVER IS DIFFERENT</h2>
+            <p>Strict rules, no casuals. Pure competition.</p>
+            <a href="https://discord.gg/nTFQYtmZAt" target="_blank" class="btn">JOIN DISCORD</a>
+        </div>
+        <div id="online-panel" class="panel">
+            <h2>ONLINE HUB</h2>
+            <ul id="online-list">
+                <li>GhostRiley</li>
+                <li>TryhardX</li>
+                <li>PvP_King</li>
+                <li>Headshot77</li>
+            </ul>
+        </div>
+        <div id="friends-panel" class="panel">
+            <h2>FRIENDS</h2>
+            <input type="text" id="friend-search" placeholder="SEARCH USER">
+            <button onclick="searchUser()">SEARCH</button>
+            <div id="friend-requests"></div>
+            <div id="friends-list"></div>
+        </div>
+        <div id="chat-panel" class="panel">
+            <h2>CHAT</h2>
+            <div id="chat-friends"></div>
+            <div id="chat-window"></div>
+            <input type="text" id="chat-input" placeholder="MESSAGE">
+            <button onclick="sendMessage()">SEND</button>
+        </div>
+        <div id="pvp-panel" class="panel">
+            <h2>REQUEST PVP</h2>
+            <select id="pvp-friend-select"></select>
+            <button onclick="sendPvpRequest()">SEND REQUEST</button>
+            <div id="pvp-requests"></div>
+        </div>
+        <div id="rules-panel" class="panel">
+            <h2>PVP RULESET</h2>
+            <ul>
+                <li>FREE AIM</li>
+                <li>NO EXPLOSIVES</li>
+                <li>NO BST</li>
+                <li>BEST OF 3</li>
+            </ul>
+        </div>
+    </div>
+    <script src="assets/js/dashboard.js"></script>
+    <script src="assets/js/friends.js"></script>
+    <script src="assets/js/chat.js"></script>
+    <script src="assets/js/pvp.js"></script>
+</body>
+</html>
